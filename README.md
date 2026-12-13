@@ -1,4 +1,3 @@
-![Uploading 맹크로 윈도우 앱 헤더.png…]()
 # 맹크로 · MaengCRO
 
 가디우스 플레이를 위한 Windows용 OCR·통합 도감 도구입니다.
