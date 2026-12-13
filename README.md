@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36273588/README.md)
 <p align="center">
   <img src="maengcro-banner.png" alt="MaengCRO 맹크로" width="880">
 </p>
